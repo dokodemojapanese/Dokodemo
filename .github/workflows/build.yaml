@@ -2,7 +2,7 @@ name: Build Dev APK
 on: workflow_dispatch
 
 env:
-  DEV_VER: "1.0.7"
+  DEV_VER: "1.0.8"
 
 jobs:
   build:
